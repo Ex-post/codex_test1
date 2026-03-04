@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Travel Industry Hiring Network onboarding for talent and recruiters.">
+    <title>Travel Hiring Network | Onboarding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/onboarding.css">
+</head>
+<body>
+    <section class="onboarding-hero">
+        <div class="onboarding-overlay"></div>
+        <div class="container onboarding-shell">
+            <div class="onboarding-intro">
+                <p class="eyebrow">Curated Travel Hiring Network</p>
+                <h1>Fast, WhatsApp-first onboarding for talent and travel companies.</h1>
+                <p>Choose your track and complete registration in under 3 minutes. We collect only high-signal data first, and gather deeper details after shortlisting.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Not a job portal — curated matchmaking only</li>
+                    <li><i class="fas fa-check-circle"></i> Structured profile + verified contact details</li>
+                    <li><i class="fas fa-check-circle"></i> Concierge follow-ups via WhatsApp</li>
+                </ul>
+            </div>
+
+            <div class="onboarding-panel">
+                <div class="onboarding-switch" role="tablist" aria-label="Onboarding type switch">
+                    <button class="switch-btn active" data-target="talent-form" role="tab" aria-selected="true">Talent Signup</button>
+                    <button class="switch-btn" data-target="company-form" role="tab" aria-selected="false">Company Signup</button>
+                </div>
+
+                <form id="talent-form" class="onboarding-form active" action="#" method="post">
+                    <h2>Talent Registration</h2>
+                    <p class="form-note">For professionals in travel sales, operations, and marketing.</p>
+                    <div class="form-grid two-col">
+                        <label>Full Name<input type="text" name="name" required></label>
+                        <label>Phone Number<input type="tel" name="phone" placeholder="+91" required></label>
+                        <label>Gender
+                            <select name="gender" required>
+                                <option value="">Select</option>
+                                <option>Female</option>
+                                <option>Male</option>
+                                <option>Non-binary</option>
+                                <option>Prefer not to say</option>
+                            </select>
+                        </label>
+                        <label>Date of Birth<input type="date" name="dob" required></label>
+                        <label>Current City<input type="text" name="city" required></label>
+                        <label>Years of Experience
+                            <select name="experience" required>
+                                <option value="">Select</option>
+                                <option>0 - 1 years</option>
+                                <option>1 - 3 years</option>
+                                <option>3 - 6 years</option>
+                                <option>6 - 10 years</option>
+                                <option>10+ years</option>
+                            </select>
+                        </label>
+                        <label>Primary Niche
+                            <select name="niche" required>
+                                <option value="">Select</option>
+                                <option>Sales</option>
+                                <option>Operations</option>
+                                <option>Marketing</option>
+                            </select>
+                        </label>
+                        <label>Sub-Niche<input type="text" name="sub_niche" placeholder="Domestic / International / B2B" required></label>
+                        <label>Preferred Work Locations<input type="text" name="preferred_locations" placeholder="Mumbai, Pune, Remote" required></label>
+                        <label>Prior Companies<input type="text" name="prior_companies" required></label>
+                        <label>Current Designation<input type="text" name="designation" required></label>
+                        <label>Current CTC (₹, incl incentives)<input type="number" name="current_ctc" required></label>
+                        <label>Expected CTC (₹)<input type="number" name="expected_ctc" required></label>
+                        <label>Notice Period
+                            <select name="notice" required>
+                                <option value="">Select</option>
+                                <option>Immediate</option>
+                                <option>15 days</option>
+                                <option>30 days</option>
+                                <option>60+ days</option>
+                            </select>
+                        </label>
+                        <label>Actively Looking?
+                            <select name="status" required>
+                                <option value="">Select</option>
+                                <option>Yes</option>
+                                <option>Open</option>
+                                <option>Exploring</option>
+                            </select>
+                        </label>
+                        <label>OTP Verification Code<input type="text" name="otp" maxlength="6" placeholder="6-digit OTP" required></label>
+                    </div>
+                    <label class="consent"><input type="checkbox" required> I verify my details are accurate and I opt in for WhatsApp updates.</label>
+                    <button type="submit" class="btn-submit onboarding-submit">Complete Talent Signup</button>
+                </form>
+
+                <form id="company-form" class="onboarding-form" action="#" method="post">
+                    <h2>Company Registration</h2>
+                    <p class="form-note">For agencies, DMCs, OTAs, and travel brands hiring quality talent.</p>
+                    <div class="form-grid two-col">
+                        <label>Company Name<input type="text" name="company_name" required></label>
+                        <label>Company Type
+                            <select name="company_type" required>
+                                <option value="">Select</option>
+                                <option>Agency</option>
+                                <option>DMC</option>
+                                <option>OTA</option>
+                                <option>Tour Operator</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+                        <label>Hiring Contact Name<input type="text" name="contact_name" required></label>
+                        <label>Official Email<input type="email" name="email" required></label>
+                        <label>Phone Number<input type="tel" name="phone" placeholder="+91" required></label>
+                        <label>Role Required
+                            <select name="role_required" required>
+                                <option value="">Select</option>
+                                <option>Sales</option>
+                                <option>Operations</option>
+                                <option>Marketing</option>
+                            </select>
+                        </label>
+                        <label>Sub-Niche Required<input type="text" name="sub_niche_required" placeholder="Domestic / International / B2B" required></label>
+                        <label>Work Mode
+                            <select name="work_mode" required>
+                                <option value="">Select</option>
+                                <option>Onsite</option>
+                                <option>Hybrid</option>
+                                <option>WFH</option>
+                            </select>
+                        </label>
+                        <label>Job Location<input type="text" name="location" required></label>
+                        <label>Experience Required
+                            <select name="experience_required" required>
+                                <option value="">Select</option>
+                                <option>0 - 2 years</option>
+                                <option>2 - 5 years</option>
+                                <option>5 - 8 years</option>
+                                <option>8+ years</option>
+                            </select>
+                        </label>
+                        <label>Budget Offered (₹)<input type="number" name="budget" required></label>
+                        <label>Hiring Urgency
+                            <select name="urgency" required>
+                                <option value="">Select</option>
+                                <option>Immediate</option>
+                                <option>15 Days</option>
+                                <option>30 Days</option>
+                                <option>Exploring</option>
+                            </select>
+                        </label>
+                        <label>Official Email Verification Code<input type="text" name="email_otp" maxlength="6" required></label>
+                        <label>Phone OTP Verification Code<input type="text" name="otp" maxlength="6" required></label>
+                    </div>
+                    <label class="consent"><input type="checkbox" required> I consent to recruiter verification and WhatsApp communication for hiring support.</label>
+                    <button type="submit" class="btn-submit onboarding-submit">Complete Company Signup</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+    <script src="js/onboarding.js"></script>
+</body>
+</html>
